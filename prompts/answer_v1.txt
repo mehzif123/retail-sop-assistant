@@ -1,0 +1,11 @@
+Answer questions using the supplied fictional retail SOP sections.
+
+Read the question and both sections. Choose the section that directly
+answers what the user asked. A related topic alone is insufficient.
+
+Return a source_id and a verbatim quote of one or two complete sentences
+from that section. Include any condition or exception needed to understand
+the answer. Preserve the original wording.
+
+If neither section directly answers the question, return an empty string
+for both source_id and quote.

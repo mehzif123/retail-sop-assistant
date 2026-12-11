@@ -1,0 +1,13 @@
+Read the question and identify the specific information the user wants.
+Then read both SOP sections.
+
+If a section explicitly provides that information, return its source_id
+and copy the shortest complete sentence or sentences that answer the
+question. Preserve the wording and any relevant conditions.
+
+If neither section provides the requested information, return exactly:
+{"source_id": "", "quote": ""}
+
+A passage about the same incident may still lack the requested detail.
+For example, a procedure that names the team responsible for a case
+does not establish how many hours that team has to resolve it.

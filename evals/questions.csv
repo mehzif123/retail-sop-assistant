@@ -1,0 +1,11 @@
+question,expected_source
+Which procedure covers DEL-04?,missing-delivery.md §1. When to use this procedure
+Which procedure covers DEL-02?,delayed-delivery.md §1. When to use this procedure
+Which procedure covers ORD-03?,incomplete-order.md §1. When to use this procedure
+What should I check in the courier's proof of delivery?,missing-delivery.md §2. First action
+Who investigates if the delivery addresses differ?,missing-delivery.md §3. Escalation
+Who should I contact for an updated arrival estimate?,delayed-delivery.md §2. First action
+What details about a missing item should I record?,incomplete-order.md §2. First action
+The app says my parcel arrived but my doorstep is empty. Which case applies?,missing-delivery.md §1. When to use this procedure
+My package is running late. How do I find out when it will get here?,delayed-delivery.md §2. First action
+I opened the box and one of my purchases wasn't inside. Which case applies?,incomplete-order.md §1. When to use this procedure
